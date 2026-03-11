@@ -4,10 +4,7 @@
 
 מערכת VaultAU תוכננה ונבנתה על בסיס ארכיטקטורת **Serverless** (ללא שרת מנוהל). בחירה עיצובית זו נועדה להבטיח שהמערכת תהיה מהירה, יציבה, וחסכונית במיוחד.
 
-
-
-[Image of Serverless Architecture web application diagram]
-
+<img width="1175" height="337" alt="image" src="https://github.com/user-attachments/assets/d77c4c56-f93c-4025-afb0-2aa9c132c929" />
 
 ## 🤔 מה זה בעצם Serverless?
 למרות השם, ארכיטקטורת Serverless לא אומרת שאין שרתים פיזיים שמריצים את הקוד. המשמעות היא ש**אנחנו, כמפתחים, לא צריכים לנהל אותם**. 
